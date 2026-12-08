@@ -1,3 +1,5 @@
+import { companyAddress } from '../data/companyAddress';
+
 const footerMenus = [
   {
     title: '기업소개',
@@ -77,16 +79,17 @@ export default function Footer() {
                 <span className="font-bold text-[#101828]">대표이사</span> 이호진
               </p>
               <p>
-                <span className="font-bold text-[#101828]">주소</span> 서울특별시 구로구 디지털로
-                31길 20 310호 (08380)
+                <span className="font-bold text-[#101828]">주소</span>
+                {' '}
+                {companyAddress}
               </p>
               <p className="flex flex-wrap items-center gap-x-2 gap-y-1">
                 <span className="font-bold text-[#101828]">이메일</span>
                 <a
-                  href="mailto:info@aictl.kr"
+                  href="mailto:lhj@odai.kr"
                   className="text-[var(--brand-primary)] transition hover:underline"
                 >
-                  info@aictl.kr
+                  lhj@odai.kr
                 </a>
                 <span className="text-[#98a2b3]" aria-hidden="true">
                   |

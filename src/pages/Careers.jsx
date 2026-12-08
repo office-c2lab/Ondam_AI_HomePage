@@ -1,3 +1,4 @@
+import { companyAddress } from '../data/companyAddress';
 import { createElement, useEffect } from 'react';
 import {
   ArrowRight,
@@ -377,7 +378,7 @@ export default function Careers() {
               </p>
             </div>
             <a
-              href="mailto:info@aictl.kr?subject=%5BONDAM%20AI%20%EC%B1%84%EC%9A%A9%20%EB%AC%B8%EC%9D%98%5D"
+              href="mailto:lhj@odai.kr?subject=%5BONDAM%20AI%20%EC%B1%84%EC%9A%A9%20%EB%AC%B8%EC%9D%98%5D"
               className="inline-flex h-14 w-fit items-center gap-3 rounded-full bg-white px-7 font-bold text-[#075df6] transition hover:-translate-y-0.5 hover:bg-[#eef5ff]"
             >
               채용 문의하기
@@ -391,7 +392,7 @@ export default function Careers() {
         <div className="mx-auto flex w-full max-w-[1200px] flex-col gap-5 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-start gap-3 text-sm leading-6 text-white/55">
             <MapPin className="mt-0.5 h-5 w-5 shrink-0 text-[#6fa4ff]" strokeWidth={1.8} />
-            <span>서울특별시 구로구 디지털로31길 20, 에이스테크노타워5차 310호</span>
+            <span>{companyAddress}</span>
           </div>
           <a
             href="/location"

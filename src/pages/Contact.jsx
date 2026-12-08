@@ -183,7 +183,7 @@ export default function Contact() {
       formData.get('message'),
     ].join('\n');
 
-    window.location.href = `mailto:info@aictl.kr?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+    window.location.href = `mailto:lhj@odai.kr?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   };
 
   return (

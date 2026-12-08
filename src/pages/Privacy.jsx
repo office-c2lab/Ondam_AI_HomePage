@@ -91,7 +91,7 @@ const marketingSections = [
         <p>본 동의는 선택 사항이며, 동의하지 않아도 문의와 상담 이용에 불이익이 없습니다.</p>
         <p>
           동의 후에도 수신된 안내의 수신 거부 방법을 이용하거나
-          <a href="mailto:info@aictl.kr"> info@aictl.kr</a>로 요청하여 언제든지 철회할 수 있습니다.
+          <a href="mailto:lhj@odai.kr"> lhj@odai.kr</a>로 요청하여 언제든지 철회할 수 있습니다.
         </p>
       </>
     ),

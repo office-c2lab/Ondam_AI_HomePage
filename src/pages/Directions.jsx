@@ -2,33 +2,29 @@ import { BusFront, CarFront, MapPin, TrainFront } from 'lucide-react';
 import { motion, useReducedMotion } from 'motion/react';
 import kakaoMapIcon from '../assets/images/kakaomap.png';
 import naverMapIcon from '../assets/images/navermap.jpg';
+import { companyAddress, companyMapQuery } from '../data/companyAddress';
 
-const companyAddress = '서울특별시 구로구 디지털로31길 20, 에이스테크노타워5차 310호 (08380)';
-const encodedAddress = encodeURIComponent(companyAddress);
-const mapCoordinates = '37.485527,126.894338';
+const encodedAddress = encodeURIComponent(companyMapQuery);
+const mapCoordinates = '37.4825548,126.8970407';
 
 const transportOptions = [
   {
     title: '지하철 이용 시',
     icon: TrainFront,
     details: [
-      '7호선 남구로역 1번 출구에서 도보 약 10분',
-      '2호선 구로디지털단지역 2번 출구에서 구로09번 버스 환승',
+      '2호선 구로디지털단지역 3번 출구에서 도보 이동',
+      '7호선 남구로역 2번 출구에서 도보 이동',
     ],
   },
   {
     title: '버스 이용 시',
     icon: BusFront,
-    details: [
-      '마을버스 구로09번 이용',
-      '에이스테크노타워5차 정류장 하차',
-      '구로디지털단지역에서 3정거장',
-    ],
+    details: ['JNK디지털타워 정류장(17635) 하차'],
   },
   {
     title: '자가용 이용 시',
     icon: CarFront,
-    details: ["내비게이션에 '에이스테크노타워 5차 주차장' 검색", '건물 지상·지하 주차장 이용'],
+    details: ["내비게이션에 'JNK디지털타워 주차장' 검색", '건물 지하 주차장 이용'],
   },
 ];
 
