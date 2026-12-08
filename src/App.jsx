@@ -31,7 +31,7 @@ export default function App() {
     '/location': <Directions />,
     '/faq': <Faq />,
     '/privacy': <Privacy />,
-    '/team': <Team />,
+    
     '/solutions/discover': <SolutionDetail solutionId="discover" />,
     '/solutions/control-internal': <SolutionDetail solutionId="control-internal" />,
     '/solutions/control-external': <SolutionDetail solutionId="control-external" />,

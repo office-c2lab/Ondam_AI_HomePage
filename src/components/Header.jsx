@@ -37,7 +37,7 @@ export default function Header() {
           { label: '회사소개', href: '#about' },
           { label: '비전과 미션', href: '#vision' },
           { label: '핵심역량', href: '#capabilities' },
-          { label: '핵심 인력', href: '/team' },
+          
         ],
       },
       {
